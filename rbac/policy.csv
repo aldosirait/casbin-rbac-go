@@ -1,0 +1,16 @@
+p, admin, articles, create
+p, admin, articles, read
+p, admin, articles, update
+p, admin, articles, delete
+p, admin, *, *
+
+p, creator, articles, create
+p, creator, articles, read
+p, creator, articles_own, update
+p, creator, articles_own, delete
+
+p, viewer, articles, read
+
+g, admin, admin
+g, creator, creator
+g, viewer, viewer
